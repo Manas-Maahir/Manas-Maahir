@@ -80,6 +80,8 @@ Load an MRI or a DICOM series, overlay brain atlases (AAL, Harvard-Oxford, Destr
 
 <!-- Updated every 6 hours by .github/workflows/activity.yml -->
 <!--START_SECTION:activity-->
+- **[E2E-prototype-1](https://github.com/Bosch-7th-dec/E2E-prototype-1)**  
+  <sub>1 push · last active Dec 8</sub>
 - **[Parser_BGL_HDFS](https://github.com/Bosch-7th-dec/Parser_BGL_HDFS)** — xip  
   <sub>last active Dec 8</sub>
 <!--END_SECTION:activity-->
